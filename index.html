@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>مراجعة الإنجليزية</title>
+<meta name="description" content="مراجعة الإنجليزية لتلاميذ المتوسط: دروس مشروحة بالعربية، مفردات، وتدريبات على نمط شهادة التعليم المتوسط.">
+<style>:root{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Lexend:wght@400;500;600&display=swap">
+<style>
+/* Layout: one narrow reading column; sticky header with scrolling tabs; cards only where an object needs to stand apart. */
+:root{
+  --bg:#f4f6f3; --surface:#ffffff; --ink:#15251f; --muted:#587068; --line:#dbe3de;
+  --accent:#0e6a52; --accent-ink:#ffffff; --accent-soft:#dff0e9;
+  --warm:#b8521a; --warm-soft:#fbe9db;
+  --ok:#1b7a43; --ok-soft:#dcf1e4; --bad:#b3261e; --bad-soft:#f9dedc; --code:#eaf1ed;
+  --f-ar:'Cairo',system-ui,sans-serif; --f-en:'Lexend','Cairo',system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1815; --surface:#17231f; --ink:#e6efeb; --muted:#9db0a8; --line:#2a3b35;
+    --accent:#4cc6a0; --accent-ink:#06231a; --accent-soft:#183a30;
+    --warm:#f0a15f; --warm-soft:#3a2819;
+    --ok:#6fd49a; --ok-soft:#173826; --bad:#f2918a; --bad-soft:#3d1f1d; --code:#1c2b26;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f1815; --surface:#17231f; --ink:#e6efeb; --muted:#9db0a8; --line:#2a3b35;
+  --accent:#4cc6a0; --accent-ink:#06231a; --accent-soft:#183a30;
+  --warm:#f0a15f; --warm-soft:#3a2819;
+  --ok:#6fd49a; --ok-soft:#173826; --bad:#f2918a; --bad-soft:#3d1f1d; --code:#1c2b26;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-en);font-size:16px;line-height:1.75;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 48px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
+.wrap{max-width:860px;margin:0 auto}
+.en{direction:ltr;text-align:left;unicode-bidi:isolate;font-family:var(--f-en)}
+h1,h2,h3{font-family:var(--f-ar);line-height:1.35;margin:0;text-wrap:balance}
+h1{font-size:clamp(1.9rem,5.5vw,2.8rem);font-weight:800}
+h2{font-size:1.5rem;font-weight:800}
+h3{font-size:1.1rem;font-weight:600}
+p{margin:0}
+a{color:var(--accent)}
+.muted{color:var(--muted)}
+.small{font-size:.9rem}
+
+/* header */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--surface);border-bottom:1px solid var(--line);
+  margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px))}
+.top .wrap{display:flex;align-items:center;gap:16px;padding-block:8px}
+.brand{font-family:var(--f-ar);font-weight:800;font-size:1.1rem;white-space:nowrap;text-decoration:none;color:var(--ink)}
+.nav{display:flex;gap:4px;overflow-x:auto;min-width:0;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{font-family:var(--f-ar);font-weight:600;font-size:.95rem;text-decoration:none;color:var(--muted);padding:6px 14px;border-radius:99px;white-space:nowrap}
+.nav a.on{background:var(--accent);color:var(--accent-ink)}
+.nav a:focus-visible,.btn:focus-visible,.opt:focus-visible,.tile:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--warm);outline-offset:2px}
+
+main{padding-block:28px;display:flex;flex-direction:column;gap:28px;min-height:70vh}
+.crumb{font-family:var(--f-ar);font-size:.9rem}
+.sec{display:flex;flex-direction:column;gap:14px}
+
+/* home */
+.hero{display:flex;flex-direction:column;gap:14px;padding-block:12px 4px}
+.hero p{font-family:var(--f-ar);font-size:1.15rem;color:var(--muted);max-width:34em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.tile{display:flex;flex-direction:column;gap:6px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;text-decoration:none;color:var(--ink);min-width:0}
+.tile:hover{border-color:var(--accent)}
+.tile h3{color:var(--accent)}
+.tile .meta{font-family:var(--f-ar);font-size:.9rem;color:var(--muted)}
+.tile p{font-family:var(--f-ar);font-size:.98rem}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;font-family:var(--f-ar)}
+.steps div{display:flex;flex-direction:column;gap:2px}
+.steps b{color:var(--warm)}
+
+/* lists of lessons / themes / papers */
+.rows{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.row{display:flex;align-items:center;gap:14px;padding:14px 4px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.row:hover{background:var(--accent-soft)}
+.row .no{flex:none;width:2rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.row .ti{flex:1;min-width:0;display:flex;flex-direction:column}
+.row .ti b{font-family:var(--f-ar);font-size:1.05rem}
+.badge{font-family:var(--f-ar);font-size:.85rem;padding:2px 10px;border-radius:99px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}
+.badge.none{background:transparent;color:var(--muted);border:1px solid var(--line)}
+
+/* lesson */
+.lesson{display:flex;flex-direction:column;gap:22px}
+.lede{font-family:var(--f-ar);font-size:1.1rem}
+.formula{background:var(--accent-soft);border-radius:12px;padding:14px 18px;display:flex;flex-direction:column;gap:6px;font-size:1.02rem}
+.formula b{color:var(--accent);font-weight:600;display:inline-block;min-width:1.6em}
+.ex{display:flex;flex-direction:column;gap:2px;padding-block:10px;border-bottom:1px solid var(--line)}
+.ex .e{font-size:1.1rem;font-weight:500}
+.ex .a{font-family:var(--f-ar);color:var(--muted);font-size:.95rem}
+.notes{font-family:var(--f-ar);margin:0;padding-inline-start:1.3rem;display:flex;flex-direction:column;gap:6px}
+.mis{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mis div{border-radius:10px;padding:10px 14px;font-size:1rem}
+.mis .w{background:var(--bad-soft);color:var(--bad);text-decoration:line-through;text-decoration-thickness:1px}
+.mis .r{background:var(--ok-soft);color:var(--ok)}
+.pager{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.btn{font-family:var(--f-ar);font-weight:600;font-size:1rem;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);padding:9px 20px;border-radius:10px;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.ghost{background:transparent;color:var(--accent)}
+.btn.warm{background:var(--warm);border-color:var(--warm);color:#fff}
+
+/* quizzes */
+.quiz{display:flex;flex-direction:column;gap:20px}
+.qq{display:flex;flex-direction:column;gap:8px}
+.qtext{font-size:1.05rem;font-weight:500}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{font-family:var(--f-en);font-size:1rem;background:var(--surface);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:8px 16px;cursor:pointer;min-width:0}
+.opt:hover{border-color:var(--accent)}
+.opt.ok{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.opt.bad{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.why{font-family:var(--f-ar);font-size:.95rem;color:var(--muted)}
+.qsum{font-family:var(--f-ar);font-weight:600;background:var(--warm-soft);color:var(--warm);padding:12px 16px;border-radius:10px}
+
+/* vocab */
+.vtools{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.vlist{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.vw{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:4px 16px;padding:12px 4px;border-bottom:1px solid var(--line);cursor:pointer}
+.vw .w{display:flex;align-items:center;gap:8px;font-size:1.1rem;font-weight:500}
+.vw .ar{font-family:var(--f-ar);font-weight:600;color:var(--accent)}
+.vw .s{grid-column:1/-1;color:var(--muted);font-size:.95rem}
+.hide-ar .vw .ar,.hide-ar .vw .s{visibility:hidden}
+.hide-ar .vw.shown .ar,.hide-ar .vw.shown .s{visibility:visible}
+.spk{border:none;background:var(--accent-soft);color:var(--accent);width:32px;height:32px;border-radius:50%;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.spk svg{width:16px;height:16px}
+
+/* exam */
+.paper{display:flex;flex-direction:column;gap:26px}
+.text{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;font-size:1.05rem;line-height:1.9}
+.text h3{font-family:var(--f-en);margin-bottom:8px}
+.part{font-family:var(--f-en);font-size:1.15rem;font-weight:600;color:var(--accent);border-bottom:2px solid var(--accent);padding-bottom:4px}
+.act{display:flex;flex-direction:column;gap:10px}
+.act .inst{font-weight:600}
+.act .hint{font-family:var(--f-ar);color:var(--muted);font-size:.92rem;margin-top:-6px}
+.item{display:flex;flex-direction:column;gap:6px;padding:10px 12px;border-radius:10px;border:1px solid transparent}
+.item.ok{background:var(--ok-soft)}
+.item.bad{background:var(--bad-soft)}
+.item .q{font-size:1.02rem}
+input.ans,input.blank,textarea{font-family:var(--f-en);font-size:1rem;direction:ltr;text-align:left;border:1.5px solid var(--line);border-radius:8px;padding:8px 12px;background:var(--surface);color:var(--ink);width:100%;min-width:0}
+input.blank{display:inline-block;width:11em;max-width:100%;padding:2px 8px}
+textarea{min-height:170px;line-height:1.7;resize:vertical}
+.tf{display:flex;gap:8px;flex-wrap:wrap}
+.tf .opt.sel{border-color:var(--accent);background:var(--accent-soft)}
+.fb{font-family:var(--f-ar);font-size:.93rem}
+.fb .m{font-family:var(--f-en);font-weight:500}
+.item.ok .fb{color:var(--ok)}
+.item.bad .fb{color:var(--bad)}
+.score{font-family:var(--f-ar);font-size:1.15rem;font-weight:800;background:var(--warm-soft);color:var(--warm);padding:14px 18px;border-radius:12px}
+.wcount{font-family:var(--f-ar);font-size:.9rem;color:var(--muted)}
+.check{display:flex;flex-direction:column;gap:4px;font-family:var(--f-ar)}
+.check label{display:flex;gap:8px;align-items:flex-start;cursor:pointer}
+.check input{margin-top:.45rem;accent-color:var(--accent)}
+.model{background:var(--code);border-radius:12px;padding:14px 18px}
+.bar{display:flex;gap:10px;flex-wrap:wrap}
+
+/* tips */
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:560px}
+th,td{padding:10px 14px;text-align:start;vertical-align:top;border-bottom:1px solid var(--line);font-family:var(--f-ar);font-size:.97rem}
+th{background:var(--accent-soft);color:var(--accent)}
+td.e{font-family:var(--f-en);direction:ltr;text-align:left;font-weight:500;width:34%}
+tr:last-child td{border-bottom:none}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;font-family:var(--f-ar)}
+.box ol,.box ul{margin:8px 0 0;padding-inline-start:1.3rem;display:flex;flex-direction:column;gap:4px}
+footer{font-family:var(--f-ar);color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);padding-block:18px;margin-top:8px}
+
+@media (max-width:520px){
+  .mis{grid-template-columns:1fr}
+  .vw{grid-template-columns:1fr}
+  .brand{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+
+</head>
+<body>
+<div id="root" dir="rtl" lang="ar">
+  <header class="top"><div class="wrap">
+    <a class="brand" href="#home">مراجعة الإنجليزية</a>
+    <nav class="nav" id="nav" aria-label="التنقل">
+      <a href="#home" data-p="home">الرئيسية</a>
+      <a href="#lessons" data-p="lessons">الدروس</a>
+      <a href="#vocab" data-p="vocab">المفردات</a>
+      <a href="#exam" data-p="exam">تدريبات الشهادة</a>
+      <a href="#tips" data-p="tips">فهم الأسئلة</a>
+    </nav>
+  </div></header>
+  <div class="wrap"><main id="main"></main>
+    <footer>موقع تعليمي مجاني وغير ربحي من إعداد الأستاذ غمري الهامل لتلاميذ متوسطة 18 فبراير (الحاجب، بسكرة). لا يطلب أي بيانات شخصية، ونتائجك تُحفظ على هاتفك فقط.</footer>
+  </div>
+</div>
+
+<script>
+/* ---------- helpers ---------- */
+const $ = s => document.querySelector(s);
+const main = $('#main');
+let store = {};
+try { store = JSON.parse(localStorage.getItem('rev-english') || '{}'); } catch (e) { store = {}; }
+function save(){ try { localStorage.setItem('rev-english', JSON.stringify(store)); } catch (e) {} }
+function setBest(cat, id, v){ store[cat] = store[cat] || {}; if (!(store[cat][id] >= v)) { store[cat][id] = v; save(); } }
+function getBest(cat, id){ return store[cat] && store[cat][id]; }
+const norm = s => (s || '').toLowerCase().replace(/[’‘]/g, "'").replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const SPK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>';
+const CAN_SPEAK = 'speechSynthesis' in window;
+function speak(t){ try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = 'en-GB'; u.rate = .85; speechSynthesis.speak(u); } catch (e) {} }
+
+/* ---------- lessons ---------- */
+// quiz item: [question, options, correctIndex, reason in Arabic]
+const LESSONS = [
+{ id:'past', en:'Simple Past', ar:'الماضي البسيط',
+  intro:'نستعمل الماضي البسيط للحديث عن عمل بدأ وانتهى في الماضي. غالبًا نجد معه كلمات تدل على الزمن مثل: yesterday, last week, in 2010, two days ago.',
+  formula:['<b>+</b> Subject + V2 (verb-ed / irregular verb)','<b>−</b> Subject + did not (didn\'t) + base verb','<b>?</b> Did + subject + base verb ?'],
+  ex:[['I played football yesterday.','لعبتُ كرة القدم أمس.'],['She went to the market last Friday.','ذهبت إلى السوق الجمعة الماضية.'],['They didn\'t watch TV last night.','لم يشاهدوا التلفاز ليلة أمس.'],['Did you finish your homework?','هل أنهيت واجبك؟']],
+  notes:['الأفعال المنتظمة تأخذ <span class="en">-ed</span> مثل <span class="en">play → played</span>.','الأفعال غير المنتظمة تُحفظ: <span class="en">go → went, see → saw, have → had, buy → bought, write → wrote, eat → ate, take → took, make → made</span>.','بعد <span class="en">did / didn\'t</span> نرجع إلى الفعل الأصلي دائمًا، لأن <span class="en">did</span> حملت الزمن.'],
+  mis:[['She didn\'t went to school.','She didn\'t go to school.'],['Did he played football?','Did he play football?']],
+  quiz:[['Yesterday, we ____ to the zoo.',['go','went','goes','going'],1,'كلمة yesterday تدل على الماضي، والفعل غير المنتظم go يصبح went.'],['She didn\'t ____ the exam.',['pass','passed','passes'],0,'بعد didn\'t نستعمل الفعل الأصلي بدون تغيير.'],['____ you see the match last night?',['Do','Did','Are'],1,'سؤال في الماضي البسيط يبدأ بـ Did.'],['He ____ a new bike last week.',['buy','buyed','bought'],2,'buy فعل غير منتظم: buy → bought.']] },
+{ id:'pastcont', en:'Past Continuous', ar:'الماضي المستمر',
+  intro:'نستعمل الماضي المستمر للحديث عن عمل كان مستمرًا في لحظة معينة في الماضي، أو عن عمل طويل قاطعه عمل قصير.',
+  formula:['<b>+</b> Subject + was / were + verb-ing','<b>−</b> Subject + wasn\'t / weren\'t + verb-ing','<b>?</b> Was / Were + subject + verb-ing ?'],
+  ex:[['I was reading when the phone rang.','كنتُ أقرأ عندما رنّ الهاتف.'],['While she was cooking, her brother was watching TV.','بينما كانت تطبخ، كان أخوها يشاهد التلفاز.'],['At 8 o\'clock, we were having dinner.','في الساعة الثامنة كنا نتناول العشاء.']],
+  notes:['العمل الطويل نضعه في الماضي المستمر، والعمل القصير القاطع في الماضي البسيط.','<span class="en">when</span> + ماضٍ بسيط، و <span class="en">while</span> + ماضٍ مستمر.','<span class="en">was</span> مع I / he / she / it، و <span class="en">were</span> مع you / we / they.'],
+  mis:[['I was watch TV.','I was watching TV.'],['They was playing.','They were playing.']],
+  quiz:[['They ____ football when it started to rain.',['played','were playing','play'],1,'لعبهم كان مستمرًا حين بدأ المطر، فنستعمل الماضي المستمر.'],['While I ____ my homework, my mother called me.',['did','was doing','do'],1,'while تأتي مع الماضي المستمر.'],['She ____ sleeping at 10 pm last night.',['was','were','did'],0,'الفاعل she يأخذ was.'],['I ____ crossing the road when the car stopped.',['am','was','were'],1,'الفاعل I في الماضي يأخذ was.']] },
+{ id:'perfect', en:'Present Perfect', ar:'المضارع التام',
+  intro:'يربط الماضي بالحاضر. نستعمله للتجارب (ever, never)، ولنتيجة ظاهرة الآن (just, already, yet)، ولمدة بدأت في الماضي وما زالت مستمرة (for, since).',
+  formula:['<b>+</b> Subject + have / has + past participle (V3)','<b>−</b> Subject + haven\'t / hasn\'t + V3','<b>?</b> Have / Has + subject + V3 ?'],
+  ex:[['I have visited Algiers twice.','زرتُ الجزائر العاصمة مرتين.'],['She has just finished her work.','لقد أنهت عملها للتو.'],['He has lived here since 2015.','يعيش هنا منذ 2015.'],['We have studied English for three years.','ندرس الإنجليزية منذ ثلاث سنوات.'],['Have you ever eaten couscous?','هل أكلتَ الكسكس من قبل؟']],
+  notes:['<span class="en">for</span> + مدة زمنية: <span class="en">for two years</span>. و <span class="en">since</span> + نقطة بداية: <span class="en">since 2020</span>.','<span class="en">has</span> مع he / she / it، و <span class="en">have</span> مع باقي الضمائر.','لا نستعمل زمنًا محددًا في الماضي (yesterday, last year) مع المضارع التام.'],
+  mis:[['I have seen him yesterday.','I saw him yesterday.'],['She have finished.','She has finished.']],
+  quiz:[['He has lived in Biskra ____ 2018.',['for','since','ago'],1,'2018 نقطة بداية، فنستعمل since.'],['We have studied English ____ four years.',['for','since','in'],0,'four years مدة، فنستعمل for.'],['She ____ just left.',['have','has','is'],1,'she تأخذ has.'],['I have ____ my homework already.',['did','done','do'],1,'بعد have نستعمل V3 وهو done.']] },
+{ id:'passive', en:'Passive Voice', ar:'المبني للمجهول',
+  intro:'نستعمله عندما يهمنا الشيء الذي وقع عليه الفعل أو الحدث نفسه، وليس من قام به.',
+  formula:['<b>Present</b> am / is / are + V3','<b>Past</b> was / were + V3','<b>Agent</b> ... + by + the doer (optional)'],
+  ex:[['Active: Ali wrote the letter.','Passive: The letter was written by Ali.'],['Active: People speak English all over the world.','Passive: English is spoken all over the world.'],['Active: They built the bridge in 2010.','Passive: The bridge was built in 2010.']],
+  notes:['الخطوات: (1) المفعول به يصبح فاعل الجملة الجديدة. (2) نحدد زمن الجملة ونضع <span class="en">to be</span> في نفس الزمن. (3) نضع الفعل في V3. (4) نضيف <span class="en">by</span> + المنفذ إن أردنا.','نفس الزمن في الجملتين: ماضٍ بسيط ← <span class="en">was / were + V3</span>، مضارع بسيط ← <span class="en">is / are + V3</span>.'],
+  mis:[['The window was broke.','The window was broken.'],['The books is sold here.','The books are sold here.']],
+  quiz:[['English ____ in many countries.',['speaks','is spoken','spoken'],1,'جملة في المضارع للمجهول: is + V3.'],['The cake ____ by my mother yesterday.',['was made','made','is made'],0,'yesterday ماضٍ، والفاعل مفرد: was + V3.'],['These books ____ in 1990.',['was written','were written','are written'],1,'books جمع وزمن ماضٍ: were + V3.'],['They built the bridge in 2010. → The bridge ____ in 2010.',['is built','was built','built'],1,'الجملة الأصلية في الماضي، والمفعول مفرد: was built.']] },
+{ id:'cond', en:'Conditionals 1 & 2', ar:'الجملة الشرطية (النوع 1 و2)',
+  intro:'النوع الأول للشرط الممكن في المستقبل. النوع الثاني لشرط غير حقيقي أو مستبعد في الحاضر، ونستعمله أيضًا لإعطاء النصيحة.',
+  formula:['<b>Type 1</b> If + simple present, will + base verb','<b>Type 2</b> If + simple past, would + base verb'],
+  ex:[['If it rains, we will stay at home.','إن أمطرت، سنبقى في البيت.'],['If you study hard, you will pass the exam.','إن اجتهدتَ ستنجح في الامتحان.'],['If I had a lot of money, I would travel around the world.','لو كان عندي مال كثير لسافرت حول العالم.'],['If I were you, I would see a doctor.','لو كنتُ مكانك لزرتُ الطبيب.']],
+  notes:['لا نضع <span class="en">will</span> بعد <span class="en">if</span> في النوع الأول.','في النوع الثاني نقول <span class="en">If I were / If he were</span> مع كل الضمائر.','<span class="en">If I were you, I would...</span> هي أشهر طريقة لإعطاء النصيحة.'],
+  mis:[['If it will rain, we stay home.','If it rains, we will stay home.'],['If I would be rich, I would help.','If I were rich, I would help.']],
+  quiz:[['If you ____ hard, you will succeed.',['work','will work','worked'],0,'النوع الأول: If + مضارع بسيط.'],['If I ____ rich, I would help the poor.',['am','were','will be'],1,'النوع الثاني: If + ماضٍ، و were مع I.'],['If she eats too much sugar, she ____ ill.',['would get','will get','got'],1,'if + مضارع بسيط ← will + فعل.'],['I would buy a car if I ____ enough money.',['have','had','will have'],1,'would في الجواب تعني أن الشرط في الماضي البسيط: had.']] },
+{ id:'compare', en:'Comparison', ar:'المقارنة',
+  intro:'نستعمل صيغة المقارنة بين شيئين، وصيغة التفضيل (الأعلى) بين ثلاثة أشياء أو أكثر.',
+  formula:['<b>Short</b> adj + er + than → the adj + est','<b>Long</b> more + adj + than → the most + adj','<b>Equal</b> as + adj + as','<b>Irregular</b> good → better → the best · bad → worse → the worst'],
+  ex:[['Algeria is bigger than Tunisia.','الجزائر أكبر من تونس.'],['This book is more interesting than that one.','هذا الكتاب أكثر إثارة للاهتمام من ذاك.'],['He is the tallest boy in the class.','هو أطول ولد في القسم.'],['Health is the most important thing in life.','الصحة أهم شيء في الحياة.'],['My bag is as heavy as yours.','حقيبتي ثقيلة مثل حقيبتك.']],
+  notes:['الكلمات القصيرة (مقطع واحد): نضيف <span class="en">er / est</span>. وإذا انتهت بحرف ساكن واحد نضاعفه: <span class="en">big → bigger</span>.','الكلمة التي تنتهي بـ y تصبح ier: <span class="en">happy → happier</span>.','الكلمات الطويلة (مقطعان فأكثر): <span class="en">more / the most</span>.','لا نجمع الطريقتين أبدًا.'],
+  mis:[['She is more taller than me.','She is taller than me.'],['He is the most tallest.','He is the tallest.']],
+  quiz:[['Mount Everest is ____ mountain in the world.',['high','higher','the highest'],2,'أعلى جبل في العالم: صيغة التفضيل the highest.'],['This exercise is ____ than the last one.',['more difficult','most difficult','difficulter'],0,'difficult كلمة طويلة: more + adj + than.'],['My sister is ____ than me.',['young','younger','the youngest'],1,'مقارنة بين شخصين: adj + er + than.'],['Maths is ____ interesting subject for me.',['most','the most','more'],1,'صيغة التفضيل بالكلمة الطويلة: the most + adj.']] },
+{ id:'modals', en:'Modals', ar:'الأفعال الناقصة',
+  intro:'تأتي قبل فعل آخر لتعبّر عن النصيحة أو الإلزام أو المنع أو القدرة أو الاحتمال.',
+  formula:['<b>Modal</b> + base verb (no to, no -s, no -ing)','<b>should</b> نصيحة · <b>must</b> إلزام · <b>mustn\'t</b> ممنوع','<b>don\'t have to</b> ليس ضروريًا · <b>can / could</b> قدرة · <b>may / might</b> احتمال'],
+  ex:[['You should drink more water.','عليك أن تشرب ماءً أكثر.'],['Students must wear the school uniform.','يجب على التلاميذ ارتداء المئزر.'],['You mustn\'t run in the corridor.','ممنوع الركض في الرواق.'],['You don\'t have to come early.','ليس ضروريًا أن تأتي باكرًا.'],['She can speak three languages.','تستطيع التحدث بثلاث لغات.'],['It might rain tomorrow.','قد تمطر غدًا.']],
+  notes:['<span class="en">mustn\'t</span> معناها ممنوع، أما <span class="en">don\'t have to</span> فمعناها غير مطلوب، وهما مختلفتان تمامًا.','الفعل بعد الفعل الناقص يكون بدون <span class="en">to</span> وبدون <span class="en">s</span>.'],
+  mis:[['She can speaks English.','She can speak English.'],['You should to sleep early.','You should sleep early.']],
+  quiz:[['You ____ eat too much fast food. It is bad for your health.',['should','shouldn\'t','can'],1,'الجملة نصيحة بعدم الفعل، فنستعمل shouldn\'t.'],['You ____ smoke here. It is forbidden.',['don\'t have to','mustn\'t','should'],1,'ممنوع = mustn\'t.'],['She ____ speak English well.',['can','cans','can to'],0,'الفعل الناقص لا يأخذ s ولا to.'],['Tomorrow is a holiday. We ____ go to school.',['mustn\'t','don\'t have to','must'],1,'العطلة تعني أن الذهاب غير ضروري: don\'t have to.']] },
+{ id:'relative', en:'Relative Pronouns', ar:'أسماء الوصل',
+  intro:'تربط جملتين في جملة واحدة وتصف اسمًا ورد قبلها.',
+  formula:['<b>who</b> → people','<b>which</b> → things / animals','<b>where</b> → places','<b>whose</b> → possession (his / her / their)'],
+  ex:[['The man who lives next door is a doctor.','الرجل الذي يسكن بجوارنا طبيب.'],['This is the book which I bought yesterday.','هذا هو الكتاب الذي اشتريته أمس.'],['That is the school where I studied.','تلك هي المدرسة التي درست فيها.'],['She is the girl whose father is a pilot.','هي الفتاة التي أبوها طيار.']],
+  notes:['للربط: <span class="en">I met a boy. He speaks three languages.</span> تصبح <span class="en">I met a boy who speaks three languages.</span>','ننظر إلى الاسم قبل أداة الربط: إنسان ← who، شيء ← which، مكان ← where، ملكية ← whose.'],
+  mis:[['The woman which teaches us is kind.','The woman who teaches us is kind.'],['This is the town who I was born.','This is the town where I was born.']],
+  quiz:[['The woman ____ teaches us English is kind.',['which','who','where'],1,'woman إنسان: who.'],['This is the town ____ I was born.',['who','where','which'],1,'town مكان: where.'],['I have a phone ____ is very old.',['who','which','whose'],1,'phone شيء: which.'],['He is the boy ____ bike was stolen.',['who','which','whose'],2,'الدراجة تخص الولد: whose.']] },
+{ id:'questions', en:'Asking Questions', ar:'طرح الأسئلة عن الكلمات المسطرة',
+  intro:'يتكرر في الامتحان تمرين: Ask questions on the underlined words. نحدد نوع المعلومة المسطرة (شخص؟ مكان؟ زمن؟ ...) ثم نختار أداة الاستفهام المناسبة.',
+  formula:['<b>Who</b> شخص · <b>What</b> شيء · <b>Where</b> مكان · <b>When</b> زمن · <b>Why</b> سبب · <b>How</b> كيف','<b>How many</b> عدد · <b>How much</b> كمية أو ثمن · <b>How long</b> مدة · <b>How often</b> تكرار · <b>Whose</b> ملكية','Wh-word + do / does / did / is / was / have + subject + verb ?'],
+  ex:[['She goes to school <u>by bus</u>. → How does she go to school?','تذهب إلى المدرسة بالحافلة.'],['They visited Tipaza <u>last summer</u>. → When did they visit Tipaza?','زاروا تيبازة الصيف الماضي.'],['<u>My father</u> bought the car. → Who bought the car?','أبي هو من اشترى السيارة.'],['The film lasted <u>two hours</u>. → How long did the film last?','دام الفيلم ساعتين.']],
+  notes:['إذا كانت الكلمة المسطرة هي <b>الفاعل</b> فلا نحتاج مساعدًا: <span class="en">Who bought the car?</span>','في باقي الحالات: أداة الاستفهام + المساعد + الفاعل + الفعل الأصلي.','المساعد يتبع زمن الجملة: <span class="en">do / does</span> للحاضر و <span class="en">did</span> للماضي.'],
+  mis:[['Where she lives?','Where does she live?'],['When did they visited?','When did they visit?']],
+  quiz:[['Ali plays football <u>on Fridays</u>.',['When does Ali play football?','Where does Ali play football?','What does Ali play?'],0,'على أيام الجمعة معلومة زمنية: When.'],['<u>My brother</u> broke the window.',['What broke the window?','Who broke the window?','Who did break the window?'],1,'المسطر شخص وهو الفاعل: Who + الفعل مباشرة.'],['They live <u>in Biskra</u>.',['Where do they live?','Where they live?','When do they live?'],0,'مكان: Where + do + فاعل + فعل.'],['The film lasted <u>two hours</u>.',['How many did the film last?','How long did the film last?','How often did the film last?'],1,'المدة: How long.']] },
+{ id:'linkers', en:'Linking Words', ar:'أدوات الربط',
+  intro:'أدوات الربط تجعل فقرتك مترابطة وتزيد علامتك في التعبير الكتابي. استعمل ثلاثًا منها على الأقل في كل فقرة.',
+  formula:['<b>and / also / moreover</b> إضافة','<b>but / however</b> تناقض','<b>because</b> سبب · <b>so</b> نتيجة','<b>First, Then, Next, After that, Finally</b> ترتيب','<b>For example</b> مثال · <b>In conclusion</b> خاتمة'],
+  ex:[['I was tired, so I went to bed early.','كنتُ متعبًا فنمتُ باكرًا.'],['I went to bed early because I was tired.','نمتُ باكرًا لأنني كنت متعبًا.'],['I like maths, but my brother prefers history.','أحب الرياضيات لكن أخي يفضل التاريخ.'],['First, wash your hands. Then, cut the vegetables. Finally, serve the meal.','أولًا اغسل يديك. ثم قطّع الخضر. وأخيرًا قدّم الوجبة.']],
+  notes:['<span class="en">because</span> تأتي قبل السبب، و <span class="en">so</span> تأتي قبل النتيجة.','<span class="en">However</span> تكون في بداية الجملة وبعدها فاصلة: <span class="en">However, it was expensive.</span>'],
+  mis:[['Because I was ill, so I stayed home.','Because I was ill, I stayed home.'],['I like tea, and I don\'t like coffee.','I like tea, but I don\'t like coffee.']],
+  quiz:[['He was ill, ____ he stayed at home.',['because','so','but'],1,'المرض سبب والبقاء في البيت نتيجة: so.'],['He stayed at home ____ he was ill.',['so','because','but'],1,'بعد الفراغ يأتي السبب: because.'],['I like tea, ____ I don\'t like coffee.',['and','but','so'],1,'الجملتان متناقضتان: but.'],['____, put the ingredients in a bowl. Then, mix them.',['Finally','First','However'],1,'الخطوة الأولى تبدأ بـ First.']] }
+];
+
+/* ---------- vocabulary ---------- */
+const VOCAB = [
+{ id:'health', ar:'الصحة', en:'Health', w:[
+ ['healthy','صحي / بصحة جيدة','Fruit is healthy.'],['ill','مريض','He is ill, so he stays in bed.'],['headache','صداع','I have a headache.'],['fever','حمّى','The child has a high fever.'],['cough','سعال','She has a bad cough.'],['medicine','دواء','Take this medicine twice a day.'],['vegetables','خضروات','Eat more vegetables.'],['exercise','تمرين / رياضة','Exercise keeps you fit.'],['diet','نظام غذائي','A good diet includes fruit and water.'],['habit','عادة','Sleeping early is a good habit.'],['harmful','ضارّ','Too much sugar is harmful.'],['recover','يتعافى / يشفى','He recovered quickly.']]},
+{ id:'past', ar:'الماضي والتاريخ', en:'The past', w:[
+ ['ancient','قديم جدًا / عريق','Ancient people lived in caves.'],['century','قرن (100 سنة)','This school is a century old.'],['past','الماضي','In the past, people had no phones.'],['discover','يكتشف','Scientists discovered a new planet.'],['invent','يخترع','Who invented the telephone?'],['traditional','تقليدي','Couscous is a traditional meal.'],['custom','عادة / تقليد اجتماعي','It is a custom to visit relatives at Eid.'],['village','قرية','She lived in a small village.'],['farmer','فلّاح','The farmer works in the field.'],['candle','شمعة','They used candles at night.'],['dawn','الفجر','He wakes up at dawn.'],['used to','اعتاد (في الماضي)','We used to play outside.']]},
+{ id:'tech', ar:'الاختراعات والتكنولوجيا', en:'Inventions', w:[
+ ['invention','اختراع','The wheel is a great invention.'],['inventor','مخترع','The inventor worked for years.'],['scientist','عالِم','The scientist made an experiment.'],['experiment','تجربة علمية','We did an experiment in the lab.'],['machine','آلة','This machine washes clothes.'],['device','جهاز','A phone is a useful device.'],['screen','شاشة','Don\'t look at the screen too long.'],['battery','بطارية','My phone battery is low.'],['electricity','كهرباء','We need electricity at home.'],['engine','محرّك','The car engine is noisy.'],['useful','مفيد','The internet is useful for study.'],['progress','تقدّم','Science makes progress every year.']]},
+{ id:'safety', ar:'السلامة والقواعد', en:'Safety', w:[
+ ['safe','آمن','Is it safe to swim here?'],['danger','خطر','Danger! Keep away.'],['accident','حادث','There was a road accident.'],['careful','حذِر','Be careful when you cross the road.'],['seat belt','حزام الأمان','Always wear your seat belt.'],['helmet','خوذة','Wear a helmet when you ride a bike.'],['fire','حريق','Call the firefighters in case of fire.'],['rule','قاعدة','Follow the school rules.'],['obey','يطيع / يمتثل','Drivers must obey the traffic lights.'],['forbidden','ممنوع','Smoking is forbidden here.'],['warning','تحذير','Read the warning sign.'],['injured','مصاب / جريح','Two people were injured.']]},
+{ id:'env', ar:'البيئة', en:'Environment', w:[
+ ['environment','البيئة','We must protect the environment.'],['pollution','التلوث','Cars cause air pollution.'],['waste','نفايات','Don\'t throw waste in the street.'],['recycle','يعيد التدوير','We recycle paper and plastic.'],['forest','غابة','Fires destroy forests.'],['protect','يحمي','Trees protect the soil.'],['save','يوفّر / ينقذ','Save water and electricity.'],['clean','نظيف / ينظّف','Keep your city clean.'],['resources','موارد','Water is a natural resource.'],['climate','مناخ','The climate is getting hotter.'],['plant','يزرع / نبتة','Let\'s plant a tree.'],['harm','يضرّ / ضرر','Plastic bags harm animals.']]},
+{ id:'school', ar:'المدرسة والمهن', en:'School and jobs', w:[
+ ['subject','مادة دراسية','English is my favourite subject.'],['timetable','جدول الحصص','Check your timetable.'],['homework','واجب منزلي','I do my homework every day.'],['pupil','تلميذ','Every pupil has a school bag.'],['headmaster','مدير المدرسة','The headmaster welcomed us.'],['engineer','مهندس','My uncle is an engineer.'],['pilot','طيّار','A pilot flies planes.'],['nurse','ممرّض / ممرّضة','The nurse helped the patient.'],['skill','مهارة','Speaking is an important skill.'],['career','مسار مهني','She wants a career in medicine.'],['dream','حلم','My dream is to become a doctor.'],['succeed','ينجح','Hard work helps you succeed.']]}
+];
+
+/* ---------- exam papers (original practice papers in the BEM format) ---------- */
+const PAPERS = [
+{ id:1, title:'Healthy Habits', ar:'العادات الصحية', theme:'Health',
+  text:'Sami is a fourteen-year-old pupil. Last year, he had bad habits. He slept late because he played video games until midnight, and he ate fast food every day. As a result, he often felt tired at school and he had a lot of headaches. One day, his teacher noticed that he was sleepy in class and she called his parents. They took him to the doctor. The doctor said, "You should sleep at least eight hours and you must eat more vegetables and fruit. If you do some exercise every day, you will feel better." Sami followed the advice. Now he goes to bed early, plays football with his friends on Fridays, and drinks plenty of water. He is healthier and he gets better marks at school.',
+  acts:[
+  { part:'Part One: Reading Comprehension and Interpretation', sub:'A. Reading Comprehension' },
+  { kind:'tf', inst:'Say whether the following statements are true or false. Justify your answer.', ar:'اختر True أو False ثم اكتب الجملة من النص التي تثبت جوابك.', items:[
+    {s:'Sami had good habits last year.', a:false, why:'"Last year, he had bad habits."'},
+    {s:'The teacher called Sami\'s parents.', a:true, why:'"she called his parents."'},
+    {s:'The doctor told Sami to eat more fast food.', a:false, why:'"you must eat more vegetables and fruit."'}]},
+  { kind:'short', inst:'Answer the following questions according to the text.', ar:'أجب حسب النص، ويفضّل بجملة كاملة.', items:[
+    {q:'Why did Sami sleep late?', model:'Because he played video games until midnight.', k:[['video games']]},
+    {q:'What did the doctor advise him to do?', model:'He advised him to sleep eight hours, eat more vegetables and fruit and do exercise.', k:[['sleep','eight hours','vegetables','fruit','exercise']]},
+    {q:'How is Sami now?', model:'He is healthier and he gets better marks.', k:[['healthier','better marks','better']]}]},
+  { kind:'word', inst:'Find in the text words that mean:', ar:'كل جواب كلمة واحدة تنقلها من النص كما هي.', items:[
+    {q:'wanting to sleep = ______', acc:['sleepy']},
+    {q:'the opposite of "early" = ______', acc:['late']},
+    {q:'the opposite of "worse" = ______', acc:['better']}]},
+  { kind:'short', inst:'What do the underlined words refer to?', ar:'الضمير يعود على اسم قبله، ابحث عنه في الجملة السابقة.', items:[
+    {q:'"he" in "he was sleepy in class"', model:'Sami', k:[['sami']]},
+    {q:'"They" in "They took him to the doctor"', model:'Sami\'s parents', k:[['parents']]},
+    {q:'"she" in "she called his parents"', model:'The teacher', k:[['teacher']]}]},
+  { part:'', sub:'B. Mastery of Language' },
+  { kind:'fill', inst:'Put the verbs between brackets in the correct tense.', ar:'انظر إلى كلمة الزمن في الجملة (last year, now, if, while).', items:[
+    {q:'Last year, Sami ____ (sleep) late.', acc:['slept']},
+    {q:'If you ____ (do) exercise, you will feel better.', acc:['do']},
+    {q:'Now he ____ (go) to bed early.', acc:['goes']},
+    {q:'While Sami ____ (play) video games, his father came in.', acc:['was playing']}]},
+  { kind:'ask', inst:'Ask questions on the underlined words.', ar:'حدد نوع المعلومة المسطرة ثم اختر أداة الاستفهام المناسبة.', items:[
+    {q:'Sami plays football <u>on Fridays</u>.', model:'When does Sami play football?', acc:['when does sami play football','on which day does sami play football','what day does sami play football']},
+    {q:'The doctor advised him to eat <u>more vegetables</u>.', model:'What did the doctor advise him to eat?', acc:['what did the doctor advise him to eat','what did the doctor advise sami to eat','what did the doctor tell him to eat']}]},
+  { kind:'reorder', inst:'Reorder the words to make correct sentences.', ar:'ابحث عن الفاعل ثم الفعل، وابدأ بحرف كبير وأنهِ بنقطة.', items:[
+    {q:'should / eat / you / vegetables / more', model:'You should eat more vegetables.', acc:['you should eat more vegetables']},
+    {q:'early / he / goes / bed / to / now', model:'Now he goes to bed early.', acc:['now he goes to bed early','he now goes to bed early','he goes to bed early now']}]},
+  { kind:'fill', inst:'Complete with because / so / but.', ar:'because قبل السبب، so قبل النتيجة، but للتناقض.', items:[
+    {q:'Sami slept late, ____ he felt tired at school.', acc:['so']},
+    {q:'He felt tired ____ he slept late.', acc:['because']}]},
+  { part:'Part Two: Written Expression' },
+  { kind:'write', inst:'Your friend Amine sleeps late, eats fast food every day and plays video games all night. Write a paragraph (8 lines) in which you give him advice to have a healthy life. Use: should / shouldn\'t / must, if-clauses and linking words.', ar:'صديقك أمين يسهر ويأكل الوجبات السريعة. اكتب له فقرة من 8 أسطر تنصحه فيها.',
+    check:['بدأتُ بجملة تمهيدية واضحة','استعملتُ should / shouldn\'t / must في 3 جمل على الأقل','كتبتُ جملة شرطية واحدة على الأقل (If + مضارع، will + فعل)','استعملتُ 3 أدوات ربط على الأقل (First, Moreover, Finally ...)','راجعتُ الإملاء والحروف الكبيرة والنقاط'],
+    model:'Dear Amine, I am worried about your habits. First of all, you should go to bed early because sleep is important for your body. You shouldn\'t eat fast food every day; you must eat more vegetables and fruit. Moreover, if you do exercise regularly, you will feel stronger and happier. Finally, you mustn\'t play video games all night. If you follow my advice, you will be healthy. Take care!' }
+  ]},
+{ id:2, title:'Life in the Past', ar:'الحياة في الماضي', theme:'Past',
+  text:'My grandmother lived in a small village in the Aures mountains when she was young. She used to wake up at dawn and help her mother. There was no electricity, so people used candles at night. Women used to bake bread at home and men worked in the fields. Children walked to school because there were no buses. They didn\'t have computers or phones, but they used to play traditional games in the evening. Life was hard, but families were close and they helped one another. Today, my grandmother lives with us in the city. She says, "Technology makes life easier, but I miss the village." I love listening to her stories about the past.',
+  acts:[
+  { part:'Part One: Reading Comprehension and Interpretation', sub:'A. Reading Comprehension' },
+  { kind:'tf', inst:'Say whether the following statements are true or false. Justify your answer.', ar:'اختر True أو False ثم اكتب الجملة من النص التي تثبت جوابك.', items:[
+    {s:'There was electricity in the village.', a:false, why:'"There was no electricity"'},
+    {s:'Children went to school by bus.', a:false, why:'"Children walked to school because there were no buses."'},
+    {s:'Families helped one another.', a:true, why:'"families were close and they helped one another."'}]},
+  { kind:'short', inst:'Answer the following questions according to the text.', ar:'أجب حسب النص، ويفضّل بجملة كاملة.', items:[
+    {q:'Where did the grandmother live when she was young?', model:'She lived in a small village in the Aures mountains.', k:[['village','aures']]},
+    {q:'Why did people use candles?', model:'Because there was no electricity.', k:[['electricity']]},
+    {q:'What does she miss?', model:'She misses the village.', k:[['village']]}]},
+  { kind:'word', inst:'Find in the text words that mean:', ar:'كل جواب كلمة واحدة تنقلها من النص.', items:[
+    {q:'very early in the morning = ______', acc:['dawn']},
+    {q:'the opposite of "far" = ______', acc:['close']},
+    {q:'a small light made of wax = ______', acc:['candle','candles']}]},
+  { kind:'short', inst:'What do the underlined words refer to?', ar:'الضمير يعود على اسم قبله.', items:[
+    {q:'"They" in "They didn\'t have computers or phones"', model:'The children', k:[['children','people']]},
+    {q:'"She" in "She says, Technology makes life easier"', model:'My grandmother', k:[['grandmother']]}]},
+  { part:'', sub:'B. Mastery of Language' },
+  { kind:'fill', inst:'Put the verbs between brackets in the correct tense.', ar:'انتبه لكلمات: used to، because، today، many.', items:[
+    {q:'Women ____ (use) to bake bread at home.', acc:['used']},
+    {q:'Children ____ (walk) to school because there were no buses.', acc:['walked']},
+    {q:'Today, she ____ (live) with us in the city.', acc:['lives']},
+    {q:'She has ____ (tell) us many stories.', acc:['told']}]},
+  { kind:'ask', inst:'Ask questions on the underlined words.', ar:'حدد نوع المعلومة المسطرة.', items:[
+    {q:'Women used to bake bread <u>at home</u>.', model:'Where did women use to bake bread?', acc:['where did women use to bake bread','where did the women use to bake bread']},
+    {q:'People used <u>candles</u> at night.', model:'What did people use at night?', acc:['what did people use at night']}]},
+  { kind:'rewrite', inst:'Rewrite the sentences as indicated.', ar:'أعد كتابة الجملة كما هو مطلوب.', items:[
+    {q:'Children played traditional games in the evening. (use "used to")', model:'Children used to play traditional games in the evening.', acc:['children used to play traditional games in the evening']},
+    {q:'There was no electricity. People used candles. (join with "so")', model:'There was no electricity, so people used candles.', acc:['there was no electricity so people used candles']}]},
+  { kind:'fill', inst:'Complete with but / so.', ar:'but للتناقض، so للنتيجة.', items:[
+    {q:'Life was hard, ____ families were close.', acc:['but']},
+    {q:'There were no buses, ____ children walked to school.', acc:['so']}]},
+  { part:'Part Two: Written Expression' },
+  { kind:'write', inst:'Write a paragraph (8 lines) about the differences between life in the past and life today. Use: used to / didn\'t use to, comparative adjectives and linking words (but, however, so).', ar:'اكتب فقرة من 8 أسطر عن الفرق بين الحياة قديمًا واليوم.',
+    check:['ذكرتُ ثلاثة فروق على الأقل','استعملتُ used to / didn\'t use to عند الحديث عن الماضي','استعملتُ صيغة مقارنة (easier than, more comfortable than ...)','استعملتُ but / however / so','راجعتُ الإملاء والحروف الكبيرة والنقاط'],
+    model:'Life in the past was different from life today. In the past, people used to live in small villages and there was no electricity, so they used candles. Children walked to school because there were no buses, but today they go by bus or by car. People didn\'t have phones; however, today we have smartphones and the internet. Life today is easier and faster than life in the past, but families were closer before. In my opinion, technology is useful if we use it well.' }
+  ]},
+{ id:3, title:'Fleming and Penicillin', ar:'فليمنغ والبنسلين', theme:'Inventions',
+  text:'Alexander Fleming was a Scottish scientist. He was born in 1881 and he studied medicine in London. In 1928, he came back to his laboratory after a holiday. He noticed that a green mould was growing on one of his dishes and that it had killed the bacteria around it. He called the substance penicillin. At first, nobody was interested in his discovery. Later, two other scientists, Howard Florey and Ernst Chain, developed it into a medicine. Penicillin was used to treat wounded soldiers during the Second World War and it saved millions of lives. In 1945, Fleming, Florey and Chain received the Nobel Prize in Medicine. Today, penicillin is one of the most important medicines in the world.',
+  acts:[
+  { part:'Part One: Reading Comprehension and Interpretation', sub:'A. Reading Comprehension' },
+  { kind:'tf', inst:'Say whether the following statements are true or false. Justify your answer.', ar:'اختر True أو False ثم اكتب الجملة من النص التي تثبت جوابك.', items:[
+    {s:'Fleming was an English scientist.', a:false, why:'"Alexander Fleming was a Scottish scientist."'},
+    {s:'Fleming noticed the mould in 1928.', a:true, why:'"In 1928, he came back to his laboratory ... He noticed that a green mould was growing"'},
+    {s:'Nobody developed penicillin into a medicine.', a:false, why:'"Howard Florey and Ernst Chain, developed it into a medicine."'}]},
+  { kind:'short', inst:'Answer the following questions according to the text.', ar:'أجب حسب النص، ويفضّل بجملة كاملة.', items:[
+    {q:'What did Fleming notice when he came back to his laboratory?', model:'He noticed that a green mould had killed the bacteria around it.', k:[['mould','mold']]},
+    {q:'Who developed penicillin into a medicine?', model:'Howard Florey and Ernst Chain developed it.', k:[['florey','chain']]},
+    {q:'When did they receive the Nobel Prize?', model:'They received it in 1945.', k:[['1945']]}]},
+  { kind:'word', inst:'Find in the text words that mean:', ar:'كل جواب كلمة واحدة تنقلها من النص.', items:[
+    {q:'a place where scientists do experiments = ______', acc:['laboratory']},
+    {q:'very small living things that can make us ill = ______', acc:['bacteria']},
+    {q:'another word for "injured" = ______', acc:['wounded']}]},
+  { kind:'short', inst:'What do the underlined words refer to?', ar:'الضمير يعود على اسم قبله.', items:[
+    {q:'"it" in "it had killed the bacteria"', model:'The green mould', k:[['mould','mold']]},
+    {q:'"it" in "developed it into a medicine"', model:'Penicillin / his discovery', k:[['penicillin','discovery','substance']]}]},
+  { part:'', sub:'B. Mastery of Language' },
+  { kind:'fill', inst:'Put the verbs between brackets in the correct tense / form.', ar:'انتبه: in 1881، last، since then، المبني للمجهول.', items:[
+    {q:'Fleming ____ (be) born in 1881.', acc:['was']},
+    {q:'He ____ (notice) a green mould on a dish.', acc:['noticed']},
+    {q:'Penicillin ____ (use) to treat wounded soldiers.', acc:['was used']},
+    {q:'Medicine ____ (change) a lot since then.', acc:['has changed']}]},
+  { kind:'ask', inst:'Ask questions on the underlined words.', ar:'حدد نوع المعلومة المسطرة.', items:[
+    {q:'Fleming came back to his laboratory <u>in 1928</u>.', model:'When did Fleming come back to his laboratory?', acc:['when did fleming come back to his laboratory','when did fleming return to his laboratory']},
+    {q:'<u>Two other scientists</u> developed it into a medicine.', model:'Who developed it into a medicine?', acc:['who developed it into a medicine','who developed penicillin into a medicine']}]},
+  { kind:'rewrite', inst:'Rewrite the sentences in the passive voice.', ar:'المفعول يصبح فاعلًا، ثم was / were + V3، ثم by + المنفذ.', items:[
+    {q:'Florey and Chain developed penicillin.', model:'Penicillin was developed by Florey and Chain.', acc:['penicillin was developed by florey and chain','penicillin was developed by howard florey and ernst chain']},
+    {q:'Penicillin saved millions of lives.', model:'Millions of lives were saved by penicillin.', acc:['millions of lives were saved by penicillin']}]},
+  { kind:'fill', inst:'Put the adjectives between brackets in the correct form.', ar:'one of the + صيغة التفضيل.', items:[
+    {q:'Penicillin is one of the ____ (important) medicines in the world.', acc:['most important']},
+    {q:'Medicine today is ____ (good) than in 1900.', acc:['better']}]},
+  { part:'Part Two: Written Expression' },
+  { kind:'write', inst:'Write a paragraph (8 lines) about an invention that changed people\'s lives (the phone, the car, the internet ...). Say what it is used for, how life was before it, and give one advantage and one disadvantage. Use: the passive, the past simple and linking words.', ar:'اكتب فقرة من 8 أسطر عن اختراع غيّر حياة الناس.',
+    check:['عرّفتُ بالاختراع في جملة تمهيدية','استعملتُ المبني للمجهول مرة على الأقل (is used to ... / was invented ...)','قارنتُ بين الحياة قبله وبعده بالماضي البسيط','ذكرتُ ميزة وعيبًا باستعمال However / but','راجعتُ الإملاء والحروف الكبيرة والنقاط'],
+    model:'The mobile phone has changed our lives. In the past, people wrote letters and waited for days to get an answer, but today we can send a message in a second. Phones are used to call, study, take photos and find information. Moreover, they are cheaper than computers. However, if we use them too much, we will waste our time and our eyes will be tired. So we must use them wisely.' }
+  ]}
+];
+
+/* ---------- exam-question glossary ---------- */
+const GLOSS = [
+['Read the text carefully, then do the activities.','اقرأ النص بتمعّن ثم أنجز الأنشطة.','اقرأ النص مرتين: الأولى للفكرة العامة، والثانية للتفاصيل. أول ما تنظر إليه العنوان والصور.'],
+['Say whether the statements are true or false. Justify.','قل إن كانت العبارات صحيحة أم خاطئة وبرّر.','اكتب True أو False ثم انسخ من النص الجملة التي تثبت جوابك. حتى في الجملة الخاطئة انسخ الجملة التي تصححها.'],
+['Answer the following questions according to the text.','أجب عن الأسئلة حسب النص.','الجواب موجود في النص. أعد صياغة السؤال في جملة كاملة: Why did he sleep late? → He slept late because...'],
+['Find in the text words that mean... / Pick out from the text...','جد في النص كلمات معناها... / استخرج من النص...','كلمة واحدة تنقلها كما هي (نفس الحروف). لا تترجم ولا تغيّر الزمن.'],
+['What do the underlined words refer to?','إلى ماذا تعود الكلمات المسطرة؟','الضمائر (he, she, it, they, them, his) تعود على اسم ذُكر قبلها. اقرأ الجملة السابقة وجد الاسم المناسب في العدد والنوع.'],
+['Put the verbs between brackets in the correct tense.','ضع الأفعال بين القوسين في الزمن الصحيح.','ابحث عن كلمة الزمن: yesterday / last (ماضٍ بسيط)، since / for / just (مضارع تام)، while (ماضٍ مستمر)، if (شرط)، every day (مضارع بسيط).'],
+['Ask questions on the underlined words.','اطرح أسئلة عن الكلمات المسطرة.','حدد نوع المعلومة (شخص، مكان، زمن، سبب، عدد...) واختر Wh-word. ثم المساعد (do / did / is...) ثم الفاعل ثم الفعل الأصلي.'],
+['Reorder the words to make correct sentences.','رتّب الكلمات لتكوين جمل صحيحة.','ابحث عن الفاعل أولًا ثم الفعل، وابدأ بحرف كبير وأنهِ بنقطة. الترتيب العادي: فاعل + فعل + مفعول + مكان + زمان.'],
+['Rewrite the sentences as indicated. / Turn into the passive.','أعد كتابة الجمل كما هو مطلوب.','اقرأ الإشارة بين القوسين جيدًا (passive، used to، so، if ...) وطبّق الصيغة المطلوبة مع الحفاظ على المعنى.'],
+['Complete the dialogue / the sentences with the words in the box.','أكمل الحوار / الجمل بالكلمات في الإطار.','اقرأ الحوار كاملًا قبل الملء. اشطب كل كلمة تستعملها حتى لا تكررها.'],
+['Match each sentence with its function. / Join the sentences.','صِل كل جملة بوظيفتها. / اربط الجملتين.','ابحث عن الكلمات المفتاحية: should = advice، must = obligation، mustn\'t = prohibition، If I were you = advice.'],
+['Choose the best title for the text.','اختر أنسب عنوان للنص.','العنوان الجيد يلخص الفكرة الرئيسية، وليس تفصيلًا صغيرًا جاء في فقرة واحدة.'],
+['Write a paragraph of (8) lines about... Use the following ideas.','اكتب فقرة من (8) أسطر عن... مستعملًا الأفكار التالية.','اتبع الأفكار المعطاة واحدة واحدة. استعمل الأزمنة والتراكيب المطلوبة بدقة، وأدوات الربط، وراجع الإملاء في النهاية.']
+];
+
+/* ---------- quiz engine (shared by lessons and vocabulary) ---------- */
+const QZ = {};
+function quizHTML(id, qs, onDone){
+  QZ[id] = { qs, ans: {}, score: 0, onDone };
+  return '<div class="quiz" data-quiz="' + id + '">' + qs.map((x, i) =>
+    '<div class="qq"><p class="qtext en">' + (i + 1) + '. ' + x.q + '</p><div class="opts">' +
+    x.opts.map((o, j) => '<button class="opt en" data-q="' + i + '" data-o="' + j + '">' + o + '</button>').join('') +
+    '</div><p class="why" hidden></p></div>').join('') + '<div class="qsum" hidden></div></div>';
+}
+function onOption(btn){
+  const box = btn.closest('.quiz'); const st = QZ[box.dataset.quiz]; if (!st) return;
+  const i = +btn.dataset.q, j = +btn.dataset.o; if (st.ans[i] !== undefined) return;
+  const q = st.qs[i]; st.ans[i] = j; const right = j === q.a; if (right) st.score++;
+  const qq = btn.closest('.qq');
+  qq.querySelectorAll('.opt').forEach((b, k) => { if (k === q.a) b.classList.add('ok'); else if (k === j) b.classList.add('bad'); });
+  const why = qq.querySelector('.why'); why.hidden = false;
+  why.textContent = (right ? 'أحسنت. ' : 'الجواب الصحيح مظلّل بالأخضر. ') + (q.why || '');
+  if (Object.keys(st.ans).length === st.qs.length){
+    const sum = box.querySelector('.qsum'); sum.hidden = false;
+    sum.textContent = 'نتيجتك: ' + st.score + ' من ' + st.qs.length + (st.score === st.qs.length ? '. ممتاز!' : '. أعد المحاولة لتحسّن نتيجتك.');
+    if (st.onDone) st.onDone(st.score, st.qs.length);
+  }
+}
+
+/* ---------- pages ---------- */
+const bestTxt = (cat, id, total) => { const b = getBest(cat, id); return b === undefined ? '<span class="badge none">لم تبدأ</span>' : '<span class="badge">أفضل نتيجة ' + (total ? b + '/' + total : b + '%') + '</span>'; };
+function crumb(items){ return '<div class="crumb">' + items.map(x => x[1] ? '<a href="' + x[1] + '">' + x[0] + '</a>' : '<span class="muted">' + x[0] + '</span>').join(' <span class="muted">/</span> ') + '</div>'; }
+
+function pHome(){
+  const done = Object.keys(store.lessons || {}).length;
+  const vd = Object.keys(store.vocab || {}).length;
+  const ex = Object.keys(store.exams || {}).length;
+  return '<section class="hero"><h1>راجع الإنجليزية في البيت، بالعربية وبدون ضغط</h1>' +
+  '<p>شروحات القواعد بالعربية، ومفردات بالنطق والمعنى، وتدريبات على نمط أسئلة شهادة التعليم المتوسط لتتعوّد على شكل الأسئلة قبل الامتحان.</p><p class="small" style="color:var(--accent);font-weight:600">من إعداد الأستاذ غمري الهامل · متوسطة 18 فبراير، الحاجب، بسكرة</p></section>' +
+  '<section class="grid">' +
+  '<a class="tile" href="#lessons"><h3>الدروس</h3><p>' + LESSONS.length + ' دروس قواعد: الأزمنة، المبني للمجهول، الشرط، طرح الأسئلة وغيرها.</p><span class="meta">أنجزتَ ' + done + ' من ' + LESSONS.length + '</span></a>' +
+  '<a class="tile" href="#vocab"><h3>المفردات</h3><p>' + VOCAB.length + ' مواضيع، في كل موضوع 12 كلمة بمعناها ومثال، مع اختبار قصير.</p><span class="meta">اختبرتَ ' + vd + ' من ' + VOCAB.length + '</span></a>' +
+  '<a class="tile" href="#exam"><h3>تدريبات الشهادة</h3><p>' + PAPERS.length + ' مواضيع كاملة: نص، أسئلة فهم، تحكّم في اللغة، وتعبير كتابي مع نموذج.</p><span class="meta">حللتَ ' + ex + ' من ' + PAPERS.length + '</span></a>' +
+  '<a class="tile" href="#tips"><h3>فهم الأسئلة</h3><p>معنى كل صيغة سؤال تأتي في الامتحان بالإنجليزية وكيف تجيب عنها.</p><span class="meta">اقرأها قبل أول تدريب</span></a>' +
+  '</section>' +
+  '<section class="sec"><h2>كيف أراجع؟</h2><div class="steps"><div><b>1. افهم</b><span>اقرأ الدرس بالعربية وانظر إلى الأمثلة، ثم حلّ التمارين الصغيرة.</span></div><div><b>2. احفظ</b><span>كلمات الموضوع كل يوم: اضغط على الكلمة لتسمع نطقها، ثم غطِّ المعنى واختبر نفسك.</span></div><div><b>3. تدرّب</b><span>حلّ موضوعًا كاملًا، صحّحه، ثم اقرأ النموذج وقارنه بما كتبت.</span></div></div></section>';
+}
+
+function pLessons(){
+  return '<section class="sec"><h2>دروس القواعد</h2><p class="muted" style="font-family:var(--f-ar)">كل درس يبدأ بشرح بالعربية، ثم أمثلة، ثم أخطاء شائعة، وينتهي بأسئلة تُصحَّح فورًا.</p><div class="rows">' +
+  LESSONS.map((l, i) => '<a class="row" href="#lesson-' + l.id + '"><span class="no">' + (i + 1) + '</span><span class="ti"><b>' + l.ar + '</b><span class="en muted small">' + l.en + '</span></span>' + bestTxt('lessons', l.id, l.quiz.length) + '</a>').join('') + '</div></section>';
+}
+
+function pLesson(id){
+  const i = LESSONS.findIndex(l => l.id === id); if (i < 0) return pLessons();
+  const l = LESSONS[i], prev = LESSONS[i - 1], next = LESSONS[i + 1];
+  const qs = l.quiz.map(q => ({ q: q[0], opts: q[1], a: q[2], why: q[3] }));
+  return crumb([['الدروس', '#lessons'], [l.ar]]) +
+  '<article class="lesson"><div><h2>' + l.ar + '</h2><div class="en muted">' + l.en + '</div></div>' +
+  '<p class="lede">' + l.intro + '</p>' +
+  '<div class="formula en">' + l.formula.map(f => '<div>' + f + '</div>').join('') + '</div>' +
+  '<section class="sec"><h3>أمثلة</h3><div>' + l.ex.map(e => '<div class="ex"><span class="e en">' + e[0] + '</span><span class="a">' + e[1] + '</span></div>').join('') + '</div></section>' +
+  '<section class="sec"><h3>تذكّر</h3><ul class="notes">' + l.notes.map(n => '<li>' + n + '</li>').join('') + '</ul></section>' +
+  '<section class="sec"><h3>أخطاء شائعة</h3>' + l.mis.map(m => '<div class="mis en"><div class="w">' + m[0] + '</div><div class="r">' + m[1] + '</div></div>').join('') + '</section>' +
+  '<section class="sec"><h3>اختبر نفسك</h3>' + quizHTML('L-' + l.id, qs, s => setBest('lessons', l.id, s)) + '</section>' +
+  '<div class="pager">' + (prev ? '<a class="btn ghost" href="#lesson-' + prev.id + '">الدرس السابق: ' + prev.ar + '</a>' : '<span></span>') + (next ? '<a class="btn" href="#lesson-' + next.id + '">الدرس التالي: ' + next.ar + '</a>' : '<a class="btn" href="#exam">انتقل إلى تدريبات الشهادة</a>') + '</div></article>';
+}
+
+function pVocabList(){
+  return '<section class="sec"><h2>المفردات</h2><p class="muted" style="font-family:var(--f-ar)">اختر موضوعًا، اقرأ الكلمات واستمع إلى نطقها، ثم اختبر نفسك.</p><div class="rows">' +
+  VOCAB.map((v, i) => '<a class="row" href="#vocab-' + v.id + '"><span class="no">' + (i + 1) + '</span><span class="ti"><b>' + v.ar + '</b><span class="en muted small">' + v.en + ' · ' + v.w.length + ' words</span></span>' + bestTxt('vocab', v.id, 8) + '</a>').join('') + '</div></section>';
+}
+function vocabQuiz(v){
+  const pool = shuffle(v.w).slice(0, 8);
+  const qs = pool.map(w => {
+    const wrong = shuffle(v.w.filter(x => x[0] !== w[0])).slice(0, 3).map(x => x[1]);
+    const opts = shuffle([w[1]].concat(wrong));
+    return { q: 'What does <b>' + w[0] + '</b> mean?', opts: opts.map(o => '<span style="font-family:var(--f-ar)">' + o + '</span>'), a: opts.indexOf(w[1]), why: w[0] + ' = ' + w[1] };
+  });
+  return quizHTML('V-' + v.id, qs, s => setBest('vocab', v.id, s));
+}
+function pVocab(id){
+  const v = VOCAB.find(x => x.id === id); if (!v) return pVocabList();
+  return crumb([['المفردات', '#vocab'], [v.ar]]) +
+  '<section class="sec"><h2>' + v.ar + '</h2>' +
+  '<div class="vtools"><button class="btn ghost" data-act="cover" aria-pressed="false">أخفِ المعاني للاختبار الذاتي</button><span class="muted small">عند الإخفاء اضغط على الكلمة لإظهار معناها.</span></div>' +
+  '<div class="vlist" id="vlist">' + v.w.map(w => '<div class="vw" data-w="' + w[0] + '"><div class="w en">' + (CAN_SPEAK ? '<button class="spk" data-say="' + w[0] + '" aria-label="استمع إلى نطق ' + w[0] + '">' + SPK + '</button>' : '') + '<span>' + w[0] + '</span></div><div class="ar">' + w[1] + '</div><div class="s en">' + w[2] + '</div></div>').join('') + '</div></section>' +
+  '<section class="sec"><h3>اختبر نفسك</h3><div id="vq">' + vocabQuiz(v) + '</div><div><button class="btn" data-act="newvq" data-id="' + v.id + '">اختبار جديد</button></div></section>';
+}
+
+function pExamList(){
+  return '<section class="sec"><h2>تدريبات الشهادة</h2><p class="muted" style="font-family:var(--f-ar)">مواضيع أصلية مبنية على هيكل امتحان شهادة التعليم المتوسط: نص ثم فهم ثم تحكّم في اللغة ثم تعبير كتابي. الأسئلة بالإنجليزية كما تأتي في الامتحان، وتحتها توجيه بالعربية.</p><div class="rows">' +
+  PAPERS.map(p => '<a class="row" href="#exam-' + p.id + '"><span class="no">' + p.id + '</span><span class="ti"><b>' + p.ar + '</b><span class="en muted small">' + p.title + '</span></span>' + bestTxt('exams', p.id) + '</a>').join('') + '</div></section>' +
+  '<p class="box small">هذه تدريبات مكتوبة على نمط الشهادة. لإضافة مواضيع الشهادات السابقة الرسمية نفسها، أضفها الأستاذ إلى الموقع بنفس الشكل.</p>';
+}
+function itemHTML(pid, ai, ii, kind, it){
+  const key = pid + '-' + ai + '-' + ii;
+  if (kind === 'tf') return '<div class="item" data-key="' + key + '" data-kind="tf"><div class="q en">' + (ii + 1) + '. ' + it.s + '</div><div class="tf"><button class="opt en" data-v="T">True</button><button class="opt en" data-v="F">False</button></div><input class="ans" id="j-' + key + '" placeholder="Justification: copy the sentence from the text" aria-label="Justification"><div class="fb" hidden></div></div>';
+  const inline = kind === 'fill' && it.q.indexOf('____') > -1;
+  const q = inline ? it.q.replace('____', '<input class="blank" id="a-' + key + '" aria-label="answer">') : it.q;
+  return '<div class="item" data-key="' + key + '" data-kind="' + kind + '"><div class="q en">' + (ii + 1) + '. ' + q + '</div>' + (inline ? '' : '<input class="ans" id="a-' + key + '" aria-label="answer" autocomplete="off">') + '<div class="fb" hidden></div></div>';
+}
+function pExam(id){
+  const p = PAPERS.find(x => x.id === +id); if (!p) return pExamList();
+  let out = crumb([['تدريبات الشهادة', '#exam'], [p.ar]]) + '<div class="paper"><div><h2>' + p.ar + '</h2><div class="en muted">' + p.title + '</div></div>';
+  out += '<div class="text en"><h3>' + p.title + '</h3>' + p.text + '</div>';
+  let n = 0;
+  p.acts.forEach((a, ai) => {
+    if (a.part !== undefined && !a.kind){
+      if (a.part) out += '<div class="part">' + a.part + '</div>';
+      if (a.sub) out += '<div class="part" style="font-size:1rem;color:var(--ink);border:none">' + a.sub + '</div>';
+      return;
+    }
+    n++;
+    out += '<section class="act"><div class="inst en">Activity ' + n + ': ' + a.inst + '</div><div class="hint">' + a.ar + '</div>';
+    if (a.kind === 'write'){
+      out += '<textarea class="en" id="w-' + p.id + '" dir="ltr" placeholder="Write your paragraph here..." aria-label="paragraph"></textarea><div class="wcount" id="wc-' + p.id + '">0 كلمة</div>' +
+        '<div class="check">' + a.check.map((c, k) => '<label><input type="checkbox" id="ck-' + p.id + '-' + k + '"><span>' + c + '</span></label>').join('') + '</div>' +
+        '<div class="bar"><button class="btn warm" data-act="model" data-id="' + p.id + '">اعرض الفقرة النموذجية</button></div><div class="model en" id="md-' + p.id + '" hidden>' + a.model + '</div>';
+    } else {
+      out += a.items.map((it, ii) => itemHTML(p.id, ai, ii, a.kind, it)).join('');
+    }
+    out += '</section>';
+  });
+  out += '<div class="bar"><button class="btn" data-act="grade" data-id="' + p.id + '">صحّح الأنشطة</button><button class="btn ghost" data-act="reset" data-id="' + p.id + '">امسح الإجابات</button></div><div class="score" id="sc-' + p.id + '" hidden></div>' +
+  '<p class="muted small" style="font-family:var(--f-ar)">التصحيح الآلي يبحث عن الإجابة أو الكلمات الأساسية فيها. إذا ظهر لك خطأ فقارن إجابتك بالنموذج، فقد تكون صحيحة بصياغة مختلفة.</p></div>';
+  return out;
+}
+
+function gradePaper(pid){
+  const p = PAPERS.find(x => x.id === pid); let total = 0, score = 0;
+  p.acts.forEach((a, ai) => { if (!a.kind || a.kind === 'write') return; a.items.forEach((it, ii) => {
+    const box = document.querySelector('[data-key="' + pid + '-' + ai + '-' + ii + '"]'); if (!box) return;
+    total++; let ok = false, model = '';
+    if (a.kind === 'tf'){
+      const sel = box.querySelector('.opt.sel'); ok = !!sel && ((sel.dataset.v === 'T') === it.a);
+      model = (it.a ? 'True' : 'False') + ' — ' + it.why;
+    } else {
+      const inp = box.querySelector('input'); const n = norm(inp.value);
+      if (it.k) ok = n.length > 0 && it.k.every(g => g.some(w => n.indexOf(norm(w)) > -1));
+      else ok = it.acc.map(norm).indexOf(n) > -1;
+      model = it.model || it.acc[0];
+    }
+    if (ok) score++;
+    box.classList.remove('ok', 'bad'); box.classList.add(ok ? 'ok' : 'bad');
+    const fb = box.querySelector('.fb'); fb.hidden = false;
+    fb.innerHTML = (ok ? 'صحيح. ' : 'قارن مع النموذج. ') + '<span class="m en" style="display:block">' + model + '</span>';
+  }); });
+  const pct = Math.round(score / total * 100); setBest('exams', pid, pct);
+  const sc = $('#sc-' + pid); sc.hidden = false;
+  sc.textContent = 'نتيجتك: ' + score + ' من ' + total + ' (' + pct + '%). ' + (pct >= 75 ? 'عمل جيد، انتقل إلى الفقرة الكتابية.' : 'راجع الأخطاء ثم أعد المحاولة.');
+  sc.scrollIntoView({ block: 'center', behavior: 'smooth' });
+}
+
+function pTips(){
+  return '<section class="sec"><h2>فهم أسئلة الامتحان</h2><p class="lede">في الشهادة تتكرر نفس صيغ الأسئلة كل سنة. إذا فهمت ما يُطلب منك بالضبط، توفّر عليك الخوف وتكسب الوقت. هذه أشهر الصيغ.</p>' +
+  '<div class="tbl"><table><thead><tr><th>السؤال بالإنجليزية</th><th>معناه</th><th>كيف أجيب</th></tr></thead><tbody>' + GLOSS.map(g => '<tr><td class="e">' + g[0] + '</td><td>' + g[1] + '</td><td>' + g[2] + '</td></tr>').join('') + '</tbody></table></div></section>' +
+  '<section class="sec"><h2>هيكل الامتحان</h2><div class="box"><ol><li><b>Part One: Reading Comprehension and Interpretation.</b> نص قصير ثم أنشطة الفهم (صح أو خطأ، أسئلة، إيجاد كلمات، الضمائر).</li><li><b>Mastery of Language.</b> أنشطة في القواعد والمفردات (الأزمنة، طرح الأسئلة، ترتيب الجمل، أدوات الربط).</li><li><b>Part Two: Written Expression.</b> فقرة قصيرة في موقف من الحياة اليومية تستعمل فيها ما تعلمته.</li></ol></div></section>' +
+  '<section class="sec"><h2>كيف أكتب فقرة جيدة؟</h2><div class="box"><ol><li><b>جملة تمهيدية:</b> تعرّف بالموضوع (Dear Amine, I am worried about your habits.).</li><li><b>ثلاث أفكار على الأقل:</b> كل فكرة في جملة أو جملتين، وتبدأ بأداة ربط (First, Moreover, Finally).</li><li><b>التركيب المطلوب:</b> إذا طُلبت منك الشروط فاكتب جملة شرطية، وإذا طُلب الماضي فلا تخلط معه الحاضر.</li><li><b>خاتمة قصيرة:</b> (So, I think ... / Take care!).</li><li><b>المراجعة:</b> حروف كبيرة في بداية الجمل، نقطة في نهايتها، إملاء الكلمات المألوفة، ثم عدّ الأسطر.</li></ol></div></section>' +
+  '<section class="sec"><h2>نصائح يوم الامتحان</h2><div class="box"><ul><li>اقرأ كل الأسئلة قبل أن تبدأ، ثم ابدأ بالأسهل.</li><li>لا تترك ورقة فارغة: ما تعرفه من الجملة أفضل من الفراغ.</li><li>انسخ كلمات النص بدقة عندما يُطلب منك "Find in the text".</li><li>اترك للفقرة الكتابية وقتًا كافيًا ولا تؤجلها لآخر دقيقة.</li><li>اكتب بخط واضح وراجع إجاباتك قبل تسليم الورقة.</li></ul></div></section>';
+}
+
+/* ---------- router ---------- */
+function render(){
+  const h = (location.hash || '#home').slice(1); const k = h.indexOf('-');
+  const page = k < 0 ? h : h.slice(0, k), arg = k < 0 ? '' : h.slice(k + 1);
+  let html;
+  switch (page){
+    case 'lessons': html = pLessons(); break;
+    case 'lesson': html = pLesson(arg); break;
+    case 'vocab': html = arg ? pVocab(arg) : pVocabList(); break;
+    case 'exam': html = arg ? pExam(arg) : pExamList(); break;
+    case 'tips': html = pTips(); break;
+    default: html = pHome();
+  }
+  main.innerHTML = html;
+  const group = page === 'lesson' ? 'lessons' : (['lessons', 'vocab', 'exam', 'tips'].indexOf(page) > -1 ? page : 'home');
+  document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.dataset.p === group));
+  window.scrollTo(0, 0);
+}
+window.addEventListener('hashchange', render);
+
+/* ---------- events ---------- */
+main.addEventListener('click', e => {
+  const t = e.target;
+  const say = t.closest('[data-say]'); if (say){ e.stopPropagation(); speak(say.dataset.say); return; }
+  const opt = t.closest('.quiz .opt'); if (opt){ onOption(opt); return; }
+  const tf = t.closest('.tf .opt'); if (tf){ tf.parentNode.querySelectorAll('.opt').forEach(b => b.classList.remove('sel')); tf.classList.add('sel'); return; }
+  const vw = t.closest('.vw'); if (vw){ vw.classList.toggle('shown'); return; }
+  const b = t.closest('[data-act]'); if (!b) return;
+  const act = b.dataset.act;
+  if (act === 'cover'){ const l = $('#vlist'); const on = l.classList.toggle('hide-ar'); b.setAttribute('aria-pressed', on); b.textContent = on ? 'أظهر المعاني' : 'أخفِ المعاني للاختبار الذاتي'; }
+  if (act === 'newvq'){ const v = VOCAB.find(x => x.id === b.dataset.id); $('#vq').innerHTML = vocabQuiz(v); }
+  if (act === 'grade') gradePaper(+b.dataset.id);
+  if (act === 'reset'){ main.innerHTML = pExam(b.dataset.id); window.scrollTo(0, 0); }
+  if (act === 'model'){ const m = $('#md-' + b.dataset.id); m.hidden = !m.hidden; b.textContent = m.hidden ? 'اعرض الفقرة النموذجية' : 'أخفِ الفقرة النموذجية'; }
+});
+main.addEventListener('input', e => {
+  if (e.target.tagName === 'TEXTAREA'){
+    const n = (e.target.value.trim().match(/\S+/g) || []).length;
+    const c = $('#wc-' + e.target.id.slice(2)); if (c) c.textContent = n + ' كلمة';
+  }
+});
+render();
+</script>
+
+</body>
+</html>
